@@ -1,0 +1,46 @@
+{
+  "data": {
+    "train": {
+      "lines": 1575,
+      "writers": 231
+    },
+    "val": {
+      "lines": 335,
+      "writers": 49
+    },
+    "test": {
+      "lines": 353,
+      "writers": 51
+    },
+    "charset": 78
+  },
+  "results": [
+    {
+      "model": "A_1bilstm",
+      "params": 3054383,
+      "epochs": 100,
+      "val_cer": 0.33217924621624295,
+      "test_cer": 0.36069407417800853,
+      "test_wer": 0.8625723634533098,
+      "minutes": 22.03583711385727
+    },
+    {
+      "model": "B_2bilstm",
+      "params": 4631343,
+      "epochs": 100,
+      "val_cer": 0.30828964289247207,
+      "test_cer": 0.33885225199943875,
+      "test_wer": 0.8112257739743267,
+      "minutes": 24.885146637757618
+    },
+    {
+      "model": "C_2bilstm_aug",
+      "params": 4631343,
+      "epochs": 100,
+      "val_cer": 0.2363735285389257,
+      "test_cer": 0.26808848978064637,
+      "test_wer": 0.6627233828341303,
+      "minutes": 27.87217099269231
+    }
+  ]
+}
