@@ -1,0 +1,416 @@
+{
+  "A_1bilstm": {
+    "kalimat_ada_di_train": {
+      "n": 183,
+      "cer": 0.38642598000176975
+    },
+    "kalimat_baru": {
+      "n": 170,
+      "cer": 0.3318452380952381
+    },
+    "cer_per_panjang": {
+      "pendek": 0.37041351193942923,
+      "sedang": 0.30294608115619787,
+      "panjang": 0.40115120655302194
+    },
+    "baris_tepat": 0.0,
+    "kesalahan_tersering": [
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": " ",
+        "jumlah": 181
+      },
+      {
+        "jenis": "delete",
+        "asli": " ",
+        "prediksi": "",
+        "jumlah": 134
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ي",
+        "jumlah": 101
+      },
+      {
+        "jenis": "delete",
+        "asli": "ا",
+        "prediksi": "",
+        "jumlah": 71
+      },
+      {
+        "jenis": "replace",
+        "asli": "ب",
+        "prediksi": "ي",
+        "jumlah": 59
+      },
+      {
+        "jenis": "delete",
+        "asli": "م",
+        "prediksi": "",
+        "jumlah": 58
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ن",
+        "jumlah": 55
+      },
+      {
+        "jenis": "delete",
+        "asli": "ب",
+        "prediksi": "",
+        "jumlah": 50
+      },
+      {
+        "jenis": "delete",
+        "asli": "ل",
+        "prediksi": "",
+        "jumlah": 47
+      },
+      {
+        "jenis": "delete",
+        "asli": "س",
+        "prediksi": "",
+        "jumlah": 45
+      },
+      {
+        "jenis": "delete",
+        "asli": "ي",
+        "prediksi": "",
+        "jumlah": 44
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ل",
+        "jumlah": 43
+      },
+      {
+        "jenis": "delete",
+        "asli": "ن",
+        "prediksi": "",
+        "jumlah": 35
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "م",
+        "jumlah": 35
+      },
+      {
+        "jenis": "delete",
+        "asli": "د",
+        "prediksi": "",
+        "jumlah": 34
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ر",
+        "jumlah": 33
+      },
+      {
+        "jenis": "replace",
+        "asli": "ا",
+        "prediksi": "أ",
+        "jumlah": 30
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ا",
+        "jumlah": 30
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ت",
+        "jumlah": 27
+      },
+      {
+        "jenis": "delete",
+        "asli": "ت",
+        "prediksi": "",
+        "jumlah": 25
+      }
+    ]
+  },
+  "B_2bilstm": {
+    "kalimat_ada_di_train": {
+      "n": 183,
+      "cer": 0.3659853110344217
+    },
+    "kalimat_baru": {
+      "n": 170,
+      "cer": 0.3084325396825397
+    },
+    "cer_per_panjang": {
+      "pendek": 0.34905843525529023,
+      "sedang": 0.28251806559199555,
+      "panjang": 0.37790568961700244
+    },
+    "baris_tepat": 0.0056657223796034,
+    "kesalahan_tersering": [
+      {
+        "jenis": "delete",
+        "asli": " ",
+        "prediksi": "",
+        "jumlah": 131
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": " ",
+        "jumlah": 109
+      },
+      {
+        "jenis": "delete",
+        "asli": "م",
+        "prediksi": "",
+        "jumlah": 77
+      },
+      {
+        "jenis": "delete",
+        "asli": "ي",
+        "prediksi": "",
+        "jumlah": 68
+      },
+      {
+        "jenis": "delete",
+        "asli": "ا",
+        "prediksi": "",
+        "jumlah": 46
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ا",
+        "jumlah": 43
+      },
+      {
+        "jenis": "delete",
+        "asli": "ن",
+        "prediksi": "",
+        "jumlah": 43
+      },
+      {
+        "jenis": "delete",
+        "asli": "ت",
+        "prediksi": "",
+        "jumlah": 41
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ي",
+        "jumlah": 39
+      },
+      {
+        "jenis": "delete",
+        "asli": "ب",
+        "prediksi": "",
+        "jumlah": 38
+      },
+      {
+        "jenis": "delete",
+        "asli": "س",
+        "prediksi": "",
+        "jumlah": 33
+      },
+      {
+        "jenis": "delete",
+        "asli": "ل",
+        "prediksi": "",
+        "jumlah": 33
+      },
+      {
+        "jenis": "delete",
+        "asli": "ه",
+        "prediksi": "",
+        "jumlah": 32
+      },
+      {
+        "jenis": "replace",
+        "asli": "ب",
+        "prediksi": "ي",
+        "jumlah": 32
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ل",
+        "jumlah": 30
+      },
+      {
+        "jenis": "delete",
+        "asli": "ر",
+        "prediksi": "",
+        "jumlah": 28
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "م",
+        "jumlah": 27
+      },
+      {
+        "jenis": "replace",
+        "asli": "أ",
+        "prediksi": "ا",
+        "jumlah": 27
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ن",
+        "jumlah": 23
+      },
+      {
+        "jenis": "delete",
+        "asli": "ة",
+        "prediksi": "",
+        "jumlah": 22
+      }
+    ]
+  },
+  "C_2bilstm_aug": {
+    "kalimat_ada_di_train": {
+      "n": 183,
+      "cer": 0.29298292186532165
+    },
+    "kalimat_baru": {
+      "n": 170,
+      "cer": 0.24017857142857144
+    },
+    "cer_per_panjang": {
+      "pendek": 0.2762570374684527,
+      "sedang": 0.2065036131183991,
+      "panjang": 0.3124861633827762
+    },
+    "baris_tepat": 0.0084985835694051,
+    "kesalahan_tersering": [
+      {
+        "jenis": "delete",
+        "asli": " ",
+        "prediksi": "",
+        "jumlah": 141
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": " ",
+        "jumlah": 92
+      },
+      {
+        "jenis": "delete",
+        "asli": "م",
+        "prediksi": "",
+        "jumlah": 56
+      },
+      {
+        "jenis": "delete",
+        "asli": "ي",
+        "prediksi": "",
+        "jumlah": 44
+      },
+      {
+        "jenis": "delete",
+        "asli": "ا",
+        "prediksi": "",
+        "jumlah": 43
+      },
+      {
+        "jenis": "delete",
+        "asli": "ل",
+        "prediksi": "",
+        "jumlah": 41
+      },
+      {
+        "jenis": "replace",
+        "asli": "ب",
+        "prediksi": "ي",
+        "jumlah": 40
+      },
+      {
+        "jenis": "delete",
+        "asli": "ب",
+        "prediksi": "",
+        "jumlah": 36
+      },
+      {
+        "jenis": "delete",
+        "asli": "س",
+        "prediksi": "",
+        "jumlah": 35
+      },
+      {
+        "jenis": "delete",
+        "asli": "ت",
+        "prediksi": "",
+        "jumlah": 34
+      },
+      {
+        "jenis": "delete",
+        "asli": "ن",
+        "prediksi": "",
+        "jumlah": 31
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ي",
+        "jumlah": 31
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ا",
+        "jumlah": 30
+      },
+      {
+        "jenis": "replace",
+        "asli": "أ",
+        "prediksi": "ا",
+        "jumlah": 27
+      },
+      {
+        "jenis": "insert",
+        "asli": "",
+        "prediksi": "ل",
+        "jumlah": 26
+      },
+      {
+        "jenis": "delete",
+        "asli": "د",
+        "prediksi": "",
+        "jumlah": 21
+      },
+      {
+        "jenis": "replace",
+        "asli": "ت",
+        "prediksi": "ن",
+        "jumlah": 20
+      },
+      {
+        "jenis": "replace",
+        "asli": "ن",
+        "prediksi": "ت",
+        "jumlah": 19
+      },
+      {
+        "jenis": "delete",
+        "asli": "ه",
+        "prediksi": "",
+        "jumlah": 16
+      },
+      {
+        "jenis": "delete",
+        "asli": "ر",
+        "prediksi": "",
+        "jumlah": 16
+      }
+    ]
+  }
+}
