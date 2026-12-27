@@ -24,17 +24,20 @@ Splits are writer-independent, and the script checks this before training.
 ## Method
 - Preprocessing: greyscale, horizontal mirroring (right-to-left script), height 64 px, width up to 1024 px
 - Model: 4 convolutional blocks (32, 64, 128, 256), 1 or 2 BiLSTM layers (256 units per direction), linear output, CTC loss
-- Training: AdamW (lr 1e-3, weight decay 1e-4), cosine annealing (100 epochs), batch 16, gradient clipping 5, early stopping from epoch 40 (patience 15), seed 42
+- Training: AdamW (lr 1e-3, weight decay 1e-4), cosine annealing, 100 epochs for every model, batch 16, gradient clipping 5, seed 42
 
 ## Results
 
-| Model | BiLSTM | Augmentation | Epochs | Val CER | Test CER | Test WER |
+| Model | BiLSTM | Augmentation | Best epoch | Val CER | Test CER | Test WER |
 |---|---|---|---|---|---|---|
-| A | 1 | No | 40 | 33.33% | 36.03% | 85.20% |
-| B | 2 | No | 40 | 31.09% | 34.09% | 80.97% |
-| C | 2 | Yes | 100 | 24.00% | 27.07% | 65.72% |
+| A | 1 | No | 17 | 33.22% | 36.07% | 86.26% |
+| B | 2 | No | 81 | 30.83% | 33.89% | 81.12% |
+| C | 2 | Yes | 96 | 23.64% | 26.81% | 66.27% |
 
-**Caution:** C trained longer than A and B, so its improvement cannot be attributed to augmentation alone. Each model was run once.
+Each model was run once.
+
+### Data quality note
+23 test lines (CER > 80%) were inspected and none matches its transcript: 15 images contain no handwriting, 5 show different text, and 3 only partly overlap. Without them, test CER is 28.83% (A), 27.12% (B) and 18.70% (C). This is supplementary: only high-error lines were inspected. The list is in `results/verified_lines.csv`.
 
 ## Reproduce (Google Colab, GPU)
 ```bash
@@ -47,13 +50,15 @@ Exact numbers may differ slightly between GPUs and library versions.
 
 ## Repository structure
 ```
-train_saqr.py      training and evaluation
+train_saqr.py      training, evaluation and error analysis
 requirements.txt   dependencies
-results/           results.json, history_*.csv, pred_*.csv, val_cer.png
+results/           results.json, analysis.json, history_*.csv, pred_*.csv,
+                   errors_*.csv, verified_lines.csv, val_cer.png, loss.png
 ```
+`pred_*.csv` and `errors_*.csv` contain reference transcripts from SAQR (CC BY 4.0, Kasem et al.).
 
 ## Limitations
-No multi-seed evaluation, no character-level error analysis, and no comparison with pre-trained Transformer models.
+No multi-seed evaluation and no comparison with pre-trained Transformer models.
 
 ## Citation
 Kasem, M. S., et al. (2026). A paired printed-handwritten Arabic line dataset for handwriting recognition and cross-modal retrieval. *Scientific Data*. https://doi.org/10.1038/s41597-026-08545-w
